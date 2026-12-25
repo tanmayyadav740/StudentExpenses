@@ -1,0 +1,17 @@
+{
+  "name": "StudentSpend \u2014 Student Expense Tracker",
+  "short_name": "StudentSpend",
+  "description": "Track your student budget and expenses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#f5f7fb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
